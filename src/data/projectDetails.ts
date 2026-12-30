@@ -57,7 +57,7 @@ export const projectDetailsList: ProjectDetailData[] = [
     categories: ["Artificial Intelligence", "Workflow Automation"],
     shortDescription:
       "Automate repetitive business tasks, connect applications and streamline complex workflows through intelligent AI-powered automation.",
-    image: "/images/projects/ai-business-automation.jpg",
+    image: `${import.meta.env.BASE_URL}images/projects/ai-business-automation.jpg`,
     imageAlt:
       "3D holographic AI workflow automation visualization showing a glowing crystalline neural brain core above a circular pedestal connected to floating analytics panels, workflow diagrams, gears, and approval nodes",
     isIllustrativePreview: true,
@@ -137,7 +137,7 @@ export const projectDetailsList: ProjectDetailData[] = [
     categories: ["Agentic AI", "Customer Experience"],
     shortDescription:
       "An intelligent AI agent that automates customer support, delivers contextual responses and simplifies service workflows to improve customer experiences.",
-    image: "/images/projects/customer-support-ai-agent.jpg",
+    image: `${import.meta.env.BASE_URL}images/projects/customer-support-ai-agent.jpg`,
     imageAlt:
       "3D holographic customer support AI agent visualization showing a glowing assistant avatar inside a floating glass chat interface flanked by workflow nodes, analytics gauges, ticket queue panel, and holographic headset",
     isIllustrativePreview: false,
@@ -218,7 +218,7 @@ export const projectDetailsList: ProjectDetailData[] = [
     categories: ["Document AI", "Natural Language Processing"],
     shortDescription:
       "Transform unstructured business documents into organized, accessible information through intelligent data extraction, classification and automated document processing.",
-    image: "/images/projects/intelligent-document-processing.jpg",
+    image: `${import.meta.env.BASE_URL}images/projects/intelligent-document-processing.jpg`,
     imageAlt:
       "3D holographic document processing visualization showing a glowing translucent document illuminated by an OCR scan beam converting unstructured files into structured data nodes and verified workflow modules",
     isIllustrativePreview: false,
@@ -297,7 +297,7 @@ export const projectDetailsList: ProjectDetailData[] = [
     categories: ["Conversational AI", "HR Automation"],
     shortDescription:
       "Simplify human resource operations through an intelligent AI assistant that provides employees with quick access to HR policies, benefits and organizational information.",
-    image: "/images/projects/ai-powered-hr-assistant.jpg",
+    image: `${import.meta.env.BASE_URL}images/projects/ai-powered-hr-assistant.jpg`,
     imageAlt:
       "Modern enterprise HR team collaborating around an illuminated holographic glass conference table beside a global analytics display",
     isIllustrativePreview: false,
@@ -377,7 +377,7 @@ export const projectDetailsList: ProjectDetailData[] = [
     categories: ["Data Analytics", "Business Intelligence"],
     shortDescription:
       "Transform complex sales data into meaningful business insights through interactive dashboards, performance monitoring and advanced data visualization.",
-    image: "/images/projects/sales-analytics-dashboard.jpg",
+    image: `${import.meta.env.BASE_URL}images/projects/sales-analytics-dashboard.jpg`,
     imageAlt:
       "3D holographic sales analytics dashboard visualization showing glowing multi-color bar charts, ascending revenue trend curve, circular KPI gauges, and a regional insights globe over a dark reflective surface",
     isIllustrativePreview: false,
@@ -457,7 +457,7 @@ export const projectDetailsList: ProjectDetailData[] = [
     categories: ["Cloud & AI Integration", "Enterprise Software"],
     shortDescription:
       "Connect enterprise applications, databases and cloud services through a unified AI-powered platform that enables seamless data exchange and intelligent business operations.",
-    image: "/images/projects/ai-enterprise-integration.jpg",
+    image: `${import.meta.env.BASE_URL}images/projects/ai-enterprise-integration.jpg`,
     imageAlt:
       "Enterprise API integration platform visualization showing connected mobile apps, web apps, cloud services, databases, SaaS platforms, analytics, and real-time monitoring dashboards",
     isIllustrativePreview: false,

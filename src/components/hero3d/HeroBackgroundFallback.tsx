@@ -20,7 +20,7 @@ function HeroBackgroundFallback() {
     >
       <Box
         component="img"
-        src="/images/hero-ai-robot.jpg"
+        src={`${import.meta.env.BASE_URL}images/hero-ai-robot.jpg`}
         alt=""
         fetchPriority="high"
         decoding="async"

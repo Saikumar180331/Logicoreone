@@ -218,7 +218,7 @@ function IndustriesSection() {
           >
             <Box
               component="img"
-              src="/images/home-data-ai.jpg"
+              src={`${import.meta.env.BASE_URL}images/home-data-ai.jpg`}
               alt="Data analytics and artificial intelligence"
               loading="lazy"
               decoding="async"
@@ -255,7 +255,7 @@ function IndustriesSection() {
           overflow: "hidden",
 
           backgroundImage:
-            'url("/images/business-use-cases-bg.jpg")',
+            `url("${import.meta.env.BASE_URL}images/business-use-cases-bg.jpg")`,
 
           backgroundSize: "cover",
 

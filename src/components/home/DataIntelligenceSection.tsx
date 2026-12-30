@@ -191,7 +191,7 @@ function DataIntelligenceSection() {
             >
               <Box
                 component="img"
-                src="/images/data-intelligence-dashboard.jpg"
+                src={`${import.meta.env.BASE_URL}images/data-intelligence-dashboard.jpg`}
                 alt="AI business intelligence dashboard transforming multi-source data streams into real-time insights"
                 loading="lazy"
                 decoding="async"

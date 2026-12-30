@@ -14,7 +14,7 @@ ReactDOM.createRoot(
 ).render(
   <React.StrictMode>
     <AppThemeProvider>
-      <BrowserRouter>
+      <BrowserRouter basename={import.meta.env.BASE_URL}>
         <App />
       </BrowserRouter>
     </AppThemeProvider>

@@ -39,7 +39,7 @@ function HomeCTASection() {
       {/* Full-bleed human-AI collaboration background with subtle breathing zoom */}
       <Box
         component="img"
-        src="/images/home-cta-human-ai.jpg"
+        src={`${import.meta.env.BASE_URL}images/home-cta-human-ai.jpg`}
         alt=""
         loading="lazy"
         decoding="async"

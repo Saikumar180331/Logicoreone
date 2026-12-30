@@ -113,7 +113,7 @@ function ServicesHero() {
       >
         <Box
           component="img"
-          src="/images/services-hero-panorama.jpg"
+          src={`${import.meta.env.BASE_URL}images/services-hero-panorama.jpg`}
           alt=""
           sx={{
             width: "100%",
@@ -370,7 +370,7 @@ const engagementModels = [
     title: "Project-Based Development",
     description:
       "End-to-end development of customized AI applications, automation solutions and digital platforms.",
-    image: "/images/engagement-project-based.jpg",
+    image: `${import.meta.env.BASE_URL}images/engagement-project-based.jpg`,
     imageAlt:
       "Team reviewing an AI architecture diagram in a modern glass boardroom",
     icon: RocketLaunchOutlinedIcon,
@@ -384,7 +384,7 @@ const engagementModels = [
     title: "Dedicated Technology Support",
     description:
       "Collaborative engineering support aligned with ongoing technology and business requirements.",
-    image: "/images/engagement-dedicated-support.jpg",
+    image: `${import.meta.env.BASE_URL}images/engagement-dedicated-support.jpg`,
     imageAlt:
       "Engineers collaborating around dual-monitor AI and analytics workstations",
     icon: GroupsOutlinedIcon,
@@ -398,7 +398,7 @@ const engagementModels = [
     title: "Continuous Enhancement",
     description:
       "Ongoing maintenance, optimization and enhancement of existing AI and software solutions.",
-    image: "/images/engagement-continuous-enhancement.jpg",
+    image: `${import.meta.env.BASE_URL}images/engagement-continuous-enhancement.jpg`,
     imageAlt:
       "Dark high-contrast live system monitoring and performance analytics dashboards",
     icon: TrendingUpOutlinedIcon,
@@ -764,7 +764,7 @@ function ServicesCTASection() {
       >
         <Box
           component="img"
-          src="/images/services-cta-bg.jpg"
+          src={`${import.meta.env.BASE_URL}images/services-cta-bg.jpg`}
           alt=""
           loading="lazy"
           sx={{
@@ -989,7 +989,7 @@ function ServicesPage() {
         {/* Continuous dark navy & teal neural constellation background with gentle breathing zoom */}
         <Box
           component="img"
-          src="/images/services-neural-bg.jpg"
+          src={`${import.meta.env.BASE_URL}images/services-neural-bg.jpg`}
           alt=""
           aria-hidden="true"
           loading="lazy"

@@ -275,7 +275,7 @@ function AIEarth3D({
     let active = true;
     let loadedTex: THREE.Texture | null = null;
 
-    loader.load("/images/ai-earth-texture.jpg", (texture) => {
+    loader.load(`${import.meta.env.BASE_URL}images/ai-earth-texture.jpg`, (texture) => {
       if (!active) {
         texture.dispose();
         return;

@@ -317,7 +317,7 @@ function ContactPage() {
           sx={{
             position: "absolute",
             inset: 0,
-            backgroundImage: 'url("/images/contact-hero-collab.jpg")',
+            backgroundImage: `url("${import.meta.env.BASE_URL}images/contact-hero-collab.jpg")`,
             backgroundSize: "cover",
             backgroundPosition: "right center",
             backgroundRepeat: "no-repeat",

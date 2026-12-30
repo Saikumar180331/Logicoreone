@@ -41,7 +41,7 @@ const businessFunctions: BusinessFunctionCardData[] = [
     description:
       "Optimize workflows, automate complex processes and enhance operational efficiency.",
     highlights: ["Workflow Orchestration", "Process Automation", "Efficiency"],
-    image: "/images/business-functions/business-operations.jpg",
+    image: `${import.meta.env.BASE_URL}images/business-functions/business-operations.jpg`,
     icon: <AccountTreeRoundedIcon sx={{ fontSize: 25 }} />,
     accent: "#60A5FA",
     panelBg: "linear-gradient(135deg, rgba(12,35,76,0.86) 0%, rgba(6,19,46,0.93) 100%)",
@@ -60,7 +60,7 @@ const businessFunctions: BusinessFunctionCardData[] = [
     description:
       "Personalize customer engagement, uncover market insights and accelerate business growth.",
     highlights: ["Personalization", "Market Insights", "Lead Intelligence"],
-    image: "/images/business-functions/sales-marketing.jpg",
+    image: `${import.meta.env.BASE_URL}images/business-functions/sales-marketing.jpg`,
     icon: <CampaignRoundedIcon sx={{ fontSize: 25 }} />,
     accent: "#C084FC",
     panelBg: "linear-gradient(135deg, rgba(46,16,96,0.86) 0%, rgba(24,10,54,0.93) 100%)",
@@ -79,7 +79,7 @@ const businessFunctions: BusinessFunctionCardData[] = [
     description:
       "Streamline workforce processes, automate administrative tasks and enhance employee experiences.",
     highlights: ["HR Assistants", "Policy Search", "Onboarding"],
-    image: "/images/business-functions/human-resources.jpg",
+    image: `${import.meta.env.BASE_URL}images/business-functions/human-resources.jpg`,
     icon: <GroupsRoundedIcon sx={{ fontSize: 25 }} />,
     accent: "#818CF8",
     panelBg: "linear-gradient(135deg, rgba(28,32,88,0.86) 0%, rgba(15,18,52,0.93) 100%)",
@@ -98,7 +98,7 @@ const businessFunctions: BusinessFunctionCardData[] = [
     description:
       "Deliver intelligent, personalized and responsive customer interactions through AI-powered assistants.",
     highlights: ["AI Assistants", "24/7 Support", "Smart Routing"],
-    image: "/images/business-functions/customer-experience.jpg",
+    image: `${import.meta.env.BASE_URL}images/business-functions/customer-experience.jpg`,
     icon: <SupportAgentRoundedIcon sx={{ fontSize: 25 }} />,
     accent: "#22D3EE",
     panelBg: "linear-gradient(135deg, rgba(8,52,72,0.86) 0%, rgba(4,26,38,0.93) 100%)",
@@ -117,7 +117,7 @@ const businessFunctions: BusinessFunctionCardData[] = [
     description:
       "Automate IT workflows, integrate intelligent systems and accelerate digital transformation.",
     highlights: ["API Integration", "Cloud AI", "Smart Ops"],
-    image: "/images/business-functions/it-digital-ops.jpg",
+    image: `${import.meta.env.BASE_URL}images/business-functions/it-digital-ops.jpg`,
     icon: <DnsRoundedIcon sx={{ fontSize: 25 }} />,
     accent: "#FBBF24",
     panelBg: "linear-gradient(135deg, rgba(64,34,10,0.86) 0%, rgba(30,18,6,0.93) 100%)",

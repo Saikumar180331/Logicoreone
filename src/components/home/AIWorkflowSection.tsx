@@ -226,7 +226,7 @@ function AIWorkflowSection() {
           >
             <Box
               component="img"
-              src="/images/home-automation.jpg"
+              src={`${import.meta.env.BASE_URL}images/home-automation.jpg`}
               alt="Artificial intelligence automation workflow"
               loading="lazy"
               decoding="async"

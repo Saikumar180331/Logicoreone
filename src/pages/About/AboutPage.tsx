@@ -83,7 +83,7 @@ function AboutHero() {
       {/* Background image with subtle breathing zoom & mouse parallax */}
       <Box
         component="img"
-        src="/images/about-hero-collab.jpg"
+        src={`${import.meta.env.BASE_URL}images/about-hero-collab.jpg`}
         alt="Diverse team collaborating with an AI robot over glowing holographic interfaces"
         fetchPriority="high"
         decoding="async"
@@ -1119,7 +1119,7 @@ function AboutPage() {
               overflow: "hidden",
               borderRadius: { xs: "16px", md: "20px" },
               py: { xs: 6, md: 8 },
-              backgroundImage: 'url("/images/mission-vision-bg.jpg")',
+              backgroundImage: `url("${import.meta.env.BASE_URL}images/mission-vision-bg.jpg")`,
               backgroundSize: "cover",
               backgroundPosition: "center",
               backgroundRepeat: "no-repeat",

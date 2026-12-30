@@ -41,7 +41,7 @@ const solutionCards: SolutionCardData[] = [
     description:
       "Develop intelligent AI applications that generate content, understand context, enhance creativity and accelerate business productivity.",
     highlights: ["Copilots", "Content Generation", "Summarization"],
-    image: "/images/solutions/generative-ai.jpg",
+    image: `${import.meta.env.BASE_URL}images/solutions/generative-ai.jpg`,
     icon: <AutoAwesomeRoundedIcon sx={{ fontSize: 26 }} />,
     accent: "#C084FC",
     panelBg: "linear-gradient(135deg, rgba(46,16,101,0.84) 0%, rgba(24,10,56,0.92) 100%)",
@@ -60,7 +60,7 @@ const solutionCards: SolutionCardData[] = [
     description:
       "Build autonomous AI agents that reason, plan, use tools and execute complex business workflows with human oversight.",
     highlights: ["Multi-Step Planning", "Tool Calling", "Human Oversight"],
-    image: "/images/solutions/ai-agents.jpg",
+    image: `${import.meta.env.BASE_URL}images/solutions/ai-agents.jpg`,
     icon: <SmartToyRoundedIcon sx={{ fontSize: 26 }} />,
     accent: "#60A5FA",
     panelBg: "linear-gradient(135deg, rgba(15,43,92,0.84) 0%, rgba(7,22,52,0.92) 100%)",
@@ -79,7 +79,7 @@ const solutionCards: SolutionCardData[] = [
     description:
       "Connect advanced AI models with enterprise knowledge to deliver accurate, context-aware and relevant information.",
     highlights: ["Knowledge Search", "Grounded Q&A", "Data Pipelines"],
-    image: "/images/solutions/enterprise-rag.jpg",
+    image: `${import.meta.env.BASE_URL}images/solutions/enterprise-rag.jpg`,
     icon: <StorageRoundedIcon sx={{ fontSize: 26 }} />,
     accent: "#34D399",
     panelBg: "linear-gradient(135deg, rgba(6,58,52,0.84) 0%, rgba(4,32,31,0.92) 100%)",
@@ -98,7 +98,7 @@ const solutionCards: SolutionCardData[] = [
     description:
       "Develop intelligent learning systems that identify patterns, predict outcomes and support data-driven business decisions.",
     highlights: ["Forecasting", "Pattern Detection", "Decision Models"],
-    image: "/images/solutions/machine-learning.jpg",
+    image: `${import.meta.env.BASE_URL}images/solutions/machine-learning.jpg`,
     icon: <PsychologyRoundedIcon sx={{ fontSize: 26 }} />,
     accent: "#FBBF24",
     panelBg: "linear-gradient(135deg, rgba(78,34,8,0.86) 0%, rgba(38,16,4,0.93) 100%)",
@@ -117,7 +117,7 @@ const solutionCards: SolutionCardData[] = [
     description:
       "Transform repetitive and complex business processes into intelligent, connected and efficient automated workflows.",
     highlights: ["Orchestration", "API Integration", "Smart Routing"],
-    image: "/images/solutions/ai-automation.jpg",
+    image: `${import.meta.env.BASE_URL}images/solutions/ai-automation.jpg`,
     icon: <SettingsSuggestRoundedIcon sx={{ fontSize: 26 }} />,
     accent: "#F472B6",
     panelBg: "linear-gradient(135deg, rgba(84,18,52,0.86) 0%, rgba(42,9,28,0.93) 100%)",

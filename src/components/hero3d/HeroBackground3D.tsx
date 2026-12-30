@@ -10,7 +10,7 @@ import HeroBackgroundFallback from "./HeroBackgroundFallback";
 
 gsap.registerPlugin(ScrollTrigger);
 
-const ROBOT_IMAGE_URL = "/images/hero-ai-robot.jpg";
+const ROBOT_IMAGE_URL = `${import.meta.env.BASE_URL}images/hero-ai-robot.jpg`;
 const ROBOT_IMAGE_ASPECT = 1344 / 756; // exact 16:9
 
 // Exact palm-above anchor measured from public/images/hero-ai-robot.jpg

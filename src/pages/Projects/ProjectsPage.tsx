@@ -39,7 +39,7 @@ function ProjectsHero() {
       {/* Static full-bleed background image (no zoom or parallax motion) */}
       <Box
         component="img"
-        src="/images/projects-hero-wall.jpg"
+        src={`${import.meta.env.BASE_URL}images/projects-hero-wall.jpg`}
         alt=""
         aria-hidden="true"
         sx={{
@@ -182,7 +182,7 @@ function ProjectsPage() {
               rgba(30, 27, 75, 0.92),
               rgba(15, 23, 42, 0.96)
             ),
-            url("/images/projects-capabilities-bg.jpg")
+            url("${import.meta.env.BASE_URL}images/projects-capabilities-bg.jpg")
           `,
           backgroundSize: "cover",
           backgroundPosition: "center",

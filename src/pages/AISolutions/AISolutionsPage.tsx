@@ -89,7 +89,7 @@ function AICapabilitiesHero() {
       >
         <Box
           component="img"
-          src="/images/ai-capabilities-hero.jpg"
+          src={`${import.meta.env.BASE_URL}images/ai-capabilities-hero.jpg`}
           alt=""
           sx={{
             width: "100%",
@@ -270,7 +270,7 @@ function AICapabilitiesCTASection() {
       {/* Background image with smooth cinematic zoom */}
       <Box
         component="img"
-        src="/images/ai-capabilities-cta.jpg"
+        src={`${import.meta.env.BASE_URL}images/ai-capabilities-cta.jpg`}
         alt=""
         aria-hidden="true"
         loading="lazy"

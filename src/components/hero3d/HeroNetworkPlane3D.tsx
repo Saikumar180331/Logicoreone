@@ -11,7 +11,7 @@ interface HeroNetworkPlane3DProps {
   reducedMotion: boolean;
 }
 
-const IMAGE_URL = "/images/hero-ai-network-wide.jpg";
+const IMAGE_URL = `${import.meta.env.BASE_URL}images/hero-ai-network-wide.jpg`;
 const IMAGE_ASPECT = 1344 / 756; // exact 16:9
 
 /**

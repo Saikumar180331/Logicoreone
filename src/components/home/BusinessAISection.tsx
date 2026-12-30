@@ -107,7 +107,7 @@ function BusinessAISection() {
             >
               <Box
                 component="img"
-                src="/images/business-ai-boardroom.jpg"
+                src={`${import.meta.env.BASE_URL}images/business-ai-boardroom.jpg`}
                 alt="Executive team collaborating with holographic AI dashboards and neural intelligence"
                 loading="lazy"
                 decoding="async"
