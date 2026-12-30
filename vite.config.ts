@@ -4,7 +4,11 @@ import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
 export default defineConfig(({ command }) => ({
-  base: command === 'build' ? (process.env.VITE_BASE ?? '/Logicoreone/') : '/',
+  base:
+    command === 'build'
+      ? (process.env.VITE_BASE ??
+          (process.env.GITHUB_ACTIONS === 'true' ? '/Logicoreone/' : '/'))
+      : '/',
   plugins: [
     react(),
     babel({ presets: [reactCompilerPreset()] })
