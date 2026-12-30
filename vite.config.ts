@@ -7,7 +7,11 @@ export default defineConfig(({ command }) => ({
   base:
     command === 'build'
       ? (process.env.VITE_BASE ??
-          (process.env.GITHUB_ACTIONS === 'true' ? '/Logicoreone/' : '/'))
+          (process.env.VERCEL
+            ? '/'
+            : process.env.GITHUB_ACTIONS === 'true'
+              ? '/Logicoreone/'
+              : '/'))
       : '/',
   plugins: [
     react(),
