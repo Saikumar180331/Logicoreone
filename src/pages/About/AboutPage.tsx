@@ -208,10 +208,11 @@ function AboutHero() {
               letterSpacing: "-0.04em",
               lineHeight: 1.06,
               fontSize: {
-                xs: "2.45rem",
+                xs: "2.05rem",
                 sm: "3.35rem",
                 md: "4.35rem",
               },
+              overflowWrap: "break-word",
               mb: 3,
             }}
           >

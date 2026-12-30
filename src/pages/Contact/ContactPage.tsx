@@ -371,7 +371,8 @@ function ContactPage() {
                 fontWeight: 800,
                 letterSpacing: "-0.03em",
                 lineHeight: 1.08,
-                fontSize: { xs: "2.35rem", sm: "3.1rem", md: "3.65rem", lg: "4rem" },
+                fontSize: { xs: "2.05rem", sm: "3.1rem", md: "3.65rem", lg: "4rem" },
+                overflowWrap: "break-word",
                 mb: 2.8,
               }}
             >
@@ -742,7 +743,8 @@ function ContactPage() {
                         mt: 3.5,
                         px: 3.8,
                         py: 1.45,
-                        minWidth: 230,
+                        minWidth: { xs: 0, sm: 230 },
+                        width: { xs: "100%", sm: "auto" },
                         borderRadius: "12px",
                         fontWeight: 700,
                         textTransform: "none",

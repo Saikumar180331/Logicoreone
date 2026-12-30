@@ -159,7 +159,8 @@ function AICapabilitiesHero() {
               fontWeight: 800,
               lineHeight: 1.08,
               letterSpacing: "-0.03em",
-              fontSize: { xs: "2.35rem", sm: "3.05rem", md: "3.5rem", lg: "4rem" },
+              fontSize: { xs: "2rem", sm: "3.05rem", md: "3.5rem", lg: "4rem" },
+              overflowWrap: "break-word",
               mb: 2.4,
               textShadow: "0 6px 26px rgba(2,6,23,0.65)",
             }}

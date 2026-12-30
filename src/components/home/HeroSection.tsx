@@ -28,7 +28,8 @@ function HeroSection() {
         position: "relative",
 
         minHeight: {
-          xs: 680,
+          xs: 560,
+          sm: 620,
           md: 700,
         },
 
@@ -89,7 +90,7 @@ function HeroSection() {
         <Box
           sx={{
             py: {
-              xs: 9,
+              xs: 7,
               md: 12,
             },
 
@@ -149,8 +150,8 @@ function HeroSection() {
                 lineHeight: 1.03,
 
                 fontSize: {
-                  xs: "2.5rem",
-                  sm: "3.5rem",
+                  xs: "2.2rem",
+                  sm: "3.4rem",
                   md: "4.6rem",
                 },
               }}
@@ -201,11 +202,9 @@ function HeroSection() {
             <Box
               sx={{
                 display: "flex",
-
+                flexDirection: { xs: "column", sm: "row" },
                 flexWrap: "wrap",
-
                 gap: 2,
-
                 mt: 4,
               }}
             >
@@ -215,6 +214,7 @@ function HeroSection() {
                 variant="contained"
                 size="large"
                 endIcon={<ArrowForwardIcon />}
+                sx={{ width: { xs: "100%", sm: "auto" } }}
               >
                 Explore AI Capabilities
               </Button>
@@ -225,6 +225,7 @@ function HeroSection() {
                 variant="outlined"
                 size="large"
                 sx={{
+                  width: { xs: "100%", sm: "auto" },
                   color: "#FFFFFF",
 
                   borderColor:

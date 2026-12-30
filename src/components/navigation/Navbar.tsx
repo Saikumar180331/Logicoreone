@@ -44,10 +44,10 @@ function Navbar() {
           <Toolbar
             disableGutters
             sx={{
-              minHeight: { xs: 68, md: 78 },
+              minHeight: { xs: 64, md: 78 },
               display: "flex",
               alignItems: "center",
-              gap: 2,
+              gap: { xs: 0.75, sm: 2 },
             }}
           >
             {/* LogicoreOne Brand Logo */}
@@ -80,8 +80,8 @@ function Navbar() {
                 sx={{
                   display: "block",
                   width: "auto",
-                  height: { xs: 44, sm: 50, md: 56 },
-                  maxWidth: { xs: 170, sm: 210, md: 245 },
+                  height: { xs: 38, sm: 48, md: 56 },
+                  maxWidth: { xs: 148, sm: 205, md: 245 },
                   objectFit: "contain",
                 }}
               />

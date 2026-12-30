@@ -180,7 +180,7 @@ function BusinessFunctionCard3D({
       sx={{
         perspective: "1000px",
         height: "100%",
-        gridColumn: index === 4 ? { xs: "1 / -1", sm: "auto" } : "auto",
+        gridColumn: { xs: "auto", sm: index === 4 ? "1 / -1" : "auto", md: "auto" },
       }}
     >
       <Box
@@ -515,8 +515,9 @@ function BusinessFunctionsSection() {
           sx={{
             display: "grid",
             gridTemplateColumns: {
-              xs: "repeat(2, 1fr)",
-              sm: "repeat(3, 1fr)",
+              xs: "1fr",
+              sm: "repeat(2, 1fr)",
+              md: "repeat(3, 1fr)",
               lg: "repeat(5, 1fr)",
             },
             gap: { xs: 1.8, md: 2.2 },

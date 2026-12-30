@@ -214,7 +214,8 @@ function ServicesHero() {
               fontWeight: 800,
               lineHeight: 1.08,
               letterSpacing: "-0.03em",
-              fontSize: { xs: "2.35rem", sm: "3.05rem", md: "3.5rem", lg: "4rem" },
+              fontSize: { xs: "2rem", sm: "3.05rem", md: "3.5rem", lg: "4rem" },
+              overflowWrap: "break-word",
               mb: 2.5,
               textShadow: "0 6px 26px rgba(2,6,23,0.65)",
             }}
@@ -867,7 +868,7 @@ function ServicesCTASection() {
               custom={0}
               sx={{
                 display: "block",
-                whiteSpace: { sm: "nowrap" },
+                whiteSpace: { md: "nowrap" },
                 fontWeight: 700,
                 fontSize: { xs: "1.3rem", sm: "1.8rem", md: "2.3rem" },
                 mb: 0.4,
@@ -881,7 +882,7 @@ function ServicesCTASection() {
               custom={0.22}
               sx={{
                 display: "block",
-                whiteSpace: { sm: "nowrap" },
+                whiteSpace: { md: "nowrap" },
                 background:
                   "linear-gradient(90deg, #60A5FA 0%, #A78BFA 52%, #22D3EE 100%)",
                 WebkitBackgroundClip: "text",

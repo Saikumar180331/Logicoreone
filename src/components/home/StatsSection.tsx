@@ -92,7 +92,7 @@ function StatsSection() {
                 flexDirection: "column",
                 justifyContent: "center",
 
-                p: { xs: 2.5, md: 3 },
+                p: { xs: 1.8, md: 3 },
 
                 textAlign: "center",
 

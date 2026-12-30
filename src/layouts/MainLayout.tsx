@@ -10,6 +10,8 @@ function MainLayout() {
     <Box
       sx={{
         minHeight: "100vh",
+        width: "100%",
+        overflowX: "clip",
         display: "flex",
         flexDirection: "column",
       }}
@@ -47,7 +49,11 @@ function MainLayout() {
 
       <Navbar />
 
-      <Box component="main" id="main-content" sx={{ flexGrow: 1 }}>
+      <Box
+        component="main"
+        id="main-content"
+        sx={{ flexGrow: 1, width: "100%", minWidth: 0, overflowX: "clip" }}
+      >
         <Outlet />
       </Box>
 
